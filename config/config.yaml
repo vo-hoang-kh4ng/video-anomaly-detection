@@ -1,0 +1,81 @@
+# Video Anomaly Detection Configuration
+
+# Model Configuration
+model:
+  yolo_model: "yolov8n.pt"  # YOLOv8 model path
+  confidence_threshold: 0.5
+  device: "auto"  # auto, cpu, cuda
+
+# Tracking Configuration
+tracking:
+  high_thresh: 0.6
+  low_thresh: 0.1
+  new_track_thresh: 0.7
+  track_buffer: 30
+  match_thresh: 0.8
+
+# Scene Analysis Configuration
+scene_analysis:
+  near_threshold: 100.0
+  collision_threshold: 50.0
+  loitering_threshold: 60  # frames
+  sudden_stop_threshold: 5.0
+
+# Anomaly Detection Configuration
+anomaly_detection:
+  trajectory_window: 30
+  anomaly_threshold: 0.5
+  temporal_window: 60
+  
+  # Anomaly type weights
+  weights:
+    collision_risk: 0.9
+    high_speed: 0.7
+    trajectory_anomaly: 0.6
+    loitering: 0.4
+    gathering: 0.3
+
+# Video Processing Configuration
+video:
+  output_fps: 30
+  visualization: true
+  save_annotated: true
+  max_resolution: [1920, 1080]
+
+# API Configuration
+api:
+  host: "0.0.0.0"
+  port: 8000
+  cors_origins: ["*"]
+  max_file_size: 100  # MB
+
+# Dataset Configuration
+datasets:
+  ucsd_ped2:
+    path: "data/UCSD_Ped2"
+    test_path: "Test"
+    ground_truth_path: "Test_gt"
+    
+  avenue:
+    path: "data/Avenue"
+    test_path: "testing_videos"
+    ground_truth_path: "ground_truth_demo"
+    
+  shanghaitech:
+    path: "data/ShanghaiTech"
+    test_path: "testing/frames"
+    ground_truth_path: "testing/test_frame_mask"
+
+# Output Configuration
+output:
+  base_dir: "output"
+  save_results: true
+  save_videos: true
+  save_frames: false
+  
+# Logging Configuration
+logging:
+  level: "INFO"
+  file: "logs/anomaly_detection.log"
+  max_size: "10MB"
+  backup_count: 5

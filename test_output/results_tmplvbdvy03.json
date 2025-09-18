@@ -1,0 +1,714 @@
+{
+  "video_info": {
+    "path": "/tmp/tmplvbdvy03.mp4",
+    "width": 640,
+    "height": 480,
+    "fps": 10,
+    "total_frames": 30
+  },
+  "processing_stats": {
+    "frames_processed": 30,
+    "total_detections": 0,
+    "total_tracks": 0,
+    "total_anomalies": 0,
+    "processing_time": 1.7033085823059082
+  },
+  "frames": [
+    {
+      "frame_id": 0,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 0,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 0,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.07957673072814941
+    },
+    {
+      "frame_id": 1,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 1,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 1,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.055127620697021484
+    },
+    {
+      "frame_id": 2,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 2,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 2,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.05399918556213379
+    },
+    {
+      "frame_id": 3,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 3,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 3,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.053320884704589844
+    },
+    {
+      "frame_id": 4,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 4,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 4,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.054628849029541016
+    },
+    {
+      "frame_id": 5,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 5,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 5,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.05210471153259277
+    },
+    {
+      "frame_id": 6,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 6,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 6,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.05382990837097168
+    },
+    {
+      "frame_id": 7,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 7,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 7,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.07015085220336914
+    },
+    {
+      "frame_id": 8,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 8,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 8,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.061335086822509766
+    },
+    {
+      "frame_id": 9,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 9,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 9,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.05471491813659668
+    },
+    {
+      "frame_id": 10,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 10,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 10,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.05479264259338379
+    },
+    {
+      "frame_id": 11,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 11,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 11,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.048279523849487305
+    },
+    {
+      "frame_id": 12,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 12,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 12,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.04454803466796875
+    },
+    {
+      "frame_id": 13,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 13,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 13,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.05842137336730957
+    },
+    {
+      "frame_id": 14,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 14,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 14,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.056371212005615234
+    },
+    {
+      "frame_id": 15,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 15,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 15,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.04990243911743164
+    },
+    {
+      "frame_id": 16,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 16,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 16,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.0523228645324707
+    },
+    {
+      "frame_id": 17,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 17,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 17,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.05328822135925293
+    },
+    {
+      "frame_id": 18,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 18,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 18,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.06224775314331055
+    },
+    {
+      "frame_id": 19,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 19,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 19,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.06097817420959473
+    },
+    {
+      "frame_id": 20,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 20,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 20,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.055225372314453125
+    },
+    {
+      "frame_id": 21,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 21,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 21,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.054369449615478516
+    },
+    {
+      "frame_id": 22,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 22,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 22,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.053244829177856445
+    },
+    {
+      "frame_id": 23,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 23,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 23,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.054680824279785156
+    },
+    {
+      "frame_id": 24,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 24,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 24,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.06070399284362793
+    },
+    {
+      "frame_id": 25,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 25,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 25,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.0712132453918457
+    },
+    {
+      "frame_id": 26,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 26,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 26,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.05819344520568848
+    },
+    {
+      "frame_id": 27,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 27,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 27,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.058415889739990234
+    },
+    {
+      "frame_id": 28,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 28,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 28,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.054138898849487305
+    },
+    {
+      "frame_id": 29,
+      "detections": [],
+      "tracked_objects": [],
+      "scene_summary": {
+        "frame_id": 29,
+        "num_objects": 0,
+        "num_relations": 0,
+        "num_events": 0,
+        "events_by_type": {},
+        "relations_by_type": {},
+        "anomaly_level": 0.0
+      },
+      "anomalies": [],
+      "anomaly_summary": {
+        "frame_id": 29,
+        "total_anomalies": 0,
+        "max_severity": 0.0,
+        "anomaly_types": {},
+        "high_severity_count": 0
+      },
+      "processing_time": 0.05318164825439453
+    }
+  ],
+  "summary": {
+    "total_anomalies": 0,
+    "anomaly_frames": 0,
+    "max_severity": 0.0,
+    "avg_objects_per_frame": 0.0
+  }
+}
